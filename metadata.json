@@ -1,0 +1,6 @@
+{
+  "name": "PureBlocks",
+  "description": "A calm, tactile 8×8 block puzzle game with smart piece dealing, combo streaks, and offline-ready gameplay.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

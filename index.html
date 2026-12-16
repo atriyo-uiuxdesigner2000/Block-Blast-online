@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en" class="overflow-x-hidden w-full">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>PureBlocks – Block Blast Puzzle (8×8, 10×10 &amp; Daily)</title>
+    <meta
+      name="description"
+      content="Play PureBlocks, a modern Block Blast puzzle game with Classic 8×8, 10×10 Grid, and seeded Daily Challenge modes. Smooth touch controls and offline play."
+    />
+    <meta name="theme-color" content="#0B1120" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="PureBlocks" />
+    <meta property="og:title" content="PureBlocks – Block Blast Puzzle (8×8, 10×10 &amp; Daily)" />
+    <meta
+      property="og:description"
+      content="Play PureBlocks with Classic 8×8, 10×10 Grid, and Daily Challenge modes. Clear lines, stack combos, and play offline."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="PureBlocks – Block Blast Puzzle (8×8, 10×10 &amp; Daily)" />
+    <meta
+      name="twitter:description"
+      content="Play PureBlocks with Classic 8×8, 10×10 Grid, and seeded Daily Challenge modes."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "VideoGame",
+        "name": "PureBlocks",
+        "description": "A responsive Block Blast puzzle web game featuring Classic 8×8, 10×10 Grid, and date-seeded Daily Challenge modes with procedural Web Audio and offline persistence.",
+        "genre": ["Puzzle", "Casual", "Strategy"],
+        "gamePlatform": ["Web Browser", "Mobile Web", "Desktop Web"],
+        "applicationCategory": "Game",
+        "operatingSystem": "All",
+        "playMode": "SinglePlayer",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      }
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is PureBlocks completely free to play?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. PureBlocks is 100% free to play in your browser with no accounts, no paywalls, and no downloads required."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does PureBlocks work offline?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Once loaded, all game logic, animations, and Web Audio sound effects run locally inside your browser with zero external API calls."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does automatic localStorage saving work?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "After every move, your current board layout, remaining tray pieces, score, combo streak, and mode-specific best scores are saved automatically in your browser's localStorage so refreshing never loses an active run."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do mobile touch controls avoid thumb overlap?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "When dragging a block on a touch screen, PureBlocks floats the piece 55 pixels above your fingertip and shows a real-time ghost preview on the grid underneath so your thumb never blocks your view."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does the Daily Challenge work?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Every day (YYYY-MM-DD), Daily Challenge uses a deterministic seeded random number generator so every player receives the exact same sequence of blocks. Beat the 1,200-point daily target to earn today's completion badge and extend your Daily Streak."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which browsers and devices are supported?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "PureBlocks works smoothly across modern desktop and mobile browsers, including Chrome, Safari on iOS, Firefox, and Edge."
+            }
+          }
+        ]
+      }
+    </script>
+    <script>
+      (function () {
+        try {
+          var params = new URLSearchParams(window.location.search);
+          var urlTheme = params.get('theme');
+          var savedTheme = localStorage.getItem('pureblocks_theme');
+          var theme = urlTheme === 'dark' || urlTheme === 'light'
+            ? urlTheme
+            : (savedTheme || 'dark');
+          if (theme === 'dark') {
+            document.documentElement.classList.add('dark');
+          } else {
+            document.documentElement.classList.remove('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="overflow-x-hidden w-full bg-[#F1F5F9] text-slate-900 dark:bg-[#0B1120] dark:text-slate-100 antialiased selection:bg-teal-500/20">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
